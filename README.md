@@ -18,6 +18,11 @@ dimensions, optimization with SVGOMG).
 
 ## Release Notes
 
+
+### [2.0.11](https://github.com/adamnorwood/domain-swapper/compare/v2.0.10...v2.0.11)
+
+* Minor: Updates node package versions to latest.
+
 ### [2.0.10](https://github.com/adamnorwood/domain-swapper/compare/v2.0.9...v2.0.10)
 
 * Minor: Updates node package versions to latest.
