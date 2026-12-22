@@ -18,6 +18,10 @@ dimensions, optimization with SVGOMG).
 
 ## Release Notes
 
+### [2.0.12](https://github.com/adamnorwood/domain-swapper/compare/v2.0.11...v2.0.12)
+
+* Minor: since Plasmo seems to be a dead project, pin some dependencies to new versions to remove (potential) severe security vulnerabilities.
+
 
 ### [2.0.11](https://github.com/adamnorwood/domain-swapper/compare/v2.0.10...v2.0.11)
 
