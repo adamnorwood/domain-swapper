@@ -12,3 +12,4 @@ overrides:
   sharp: ^0.35.0
   msgpackr: ^1.10.1
   content-security-policy-parser: ^0.6.0
+  domutils: ^4.1.0
