@@ -12,10 +12,11 @@ export const domainSwapperSlice = createSlice({
   },
   reducers: {
     addDomain: (state, action) => {
-      if (0 === action.payload.trim().length) {
-        return {
-          ...state
-        }
+      if (
+        0 === action.payload.trim().length ||
+        state.domainsList.some(({ domain }) => domain === action.payload)
+      ) {
+        return state
       }
 
       return {
